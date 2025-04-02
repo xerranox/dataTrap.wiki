@@ -25,7 +25,7 @@ A continuación, se describen los comandos disponibles actualmente:
   **Descripción:** Pide ayuda para tu proyecto.
 
 - **`crearproyecto`**  
-  **Parámetros:** `channel.id` `role.id` `user.id` (Requerido)  
+  **Parámetros:** `channel.id` `role.id` `user.id` `String` `String` `String` `Attachment` (Requerido)  
   **Descripción:** Crea un canal de proyecto automáticamente (Solo para administradores).
 
 ## Requisitos
